@@ -20,6 +20,7 @@ mkdir -p android/app/src/main/assets docs
   head_html; cat launch-lab.html
   cat <<F
 <footer class="site-foot"><div><span class="label">Launch Lab</span> · free and open source</div><div class="site-links"><a class="btn small primary" href="$REPO_URL/releases/latest/download/LaunchLab.apk">Download the Android app</a><a class="btn small" href="$REPO_URL">Source on GitHub</a></div></footer>
+<script>window.goatcounter={path:"/launch-lab"}</script><script data-goatcounter="https://jayden99236.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>.site-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);background:var(--card);padding-block:14px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));color:var(--muted);font-size:13px}.site-links{display:flex;gap:8px;flex-wrap:wrap}.site-foot a{text-decoration:none;color:inherit}.site-foot a.primary{color:var(--accent-ink)}</style>
 F
   echo '</body></html>'
